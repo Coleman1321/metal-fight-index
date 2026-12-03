@@ -1,0 +1,72 @@
+name: Fetch photos and build site
+on:
+  push:
+    paths:
+      - '.github/workflows/fetch-and-build.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mfi-site-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch sources and data
+        run: |
+          curl -fsSL "https://muse.ai/files/1415996748253383/1825053525443834/j3hedq4nlhwnxvcbw00k4ljz/mfi-sources.tar.gz" -o mfi-sources.tar.gz
+          tar -xzf mfi-sources.tar.gz
+          rm mfi-sources.tar.gz
+          mkdir -p data/details images thumbs
+          curl -fsSL --retry 3 "https://metal-fight-index.devencoleman.chatgpt.site/catalog.json" -o data/catalog.json
+          curl -fsSL --retry 3 "https://metal-fight-index.devencoleman.chatgpt.site/parts.json" -o data/parts.json
+          python3 - <<'EOF'
+          import json
+          cat = json.load(open('data/catalog.json'))
+          ids = [e['id'] for e in cat]
+          open('detail-ids.txt', 'w').write('\n'.join(ids) + '\n')
+          urls = set()
+          for e in cat:
+              for img in e.get('images', []):
+                  urls.add(img['src'])
+                  if img.get('thumb'):
+                      urls.add(img['thumb'])
+          open('img-list.txt', 'w').write('\n'.join(sorted(urls)) + '\n')
+          print(len(ids), 'detail files,', len(urls), 'image files')
+          EOF
+          xargs -a detail-ids.txt -P 8 -I{} curl -fsSL --retry 3 "https://metal-fight-index.devencoleman.chatgpt.site/details/{}.json" -o "data/details/{}.json"
+          xargs -a img-list.txt -P 8 -I{} curl -fsSL --retry 3 --retry-delay 2 "https://metal-fight-index.devencoleman.chatgpt.site/{}" -o "{}"
+          python3 - <<'EOF'
+          import glob, json
+          bad = []
+          for p in glob.glob('data/details/*.json'):
+              try:
+                  json.load(open(p))
+              except Exception:
+                  bad.append(p)
+          for p in glob.glob('images/*.webp') + glob.glob('thumbs/*.webp'):
+              with open(p, 'rb') as f:
+                  h = f.read(12)
+              if not (h[:4] == b'RIFF' and h[8:12] == b'WEBP'):
+                  bad.append(p)
+          print('bad files:', len(bad))
+          if bad:
+              raise SystemExit('fetch verification failed: %s' % bad[:5])
+          EOF
+      - name: Build site
+        run: python3 build.py
+      - name: Publish built site to repo root
+        run: |
+          cp -a site/. ./
+          rm -rf site img-list.txt detail-ids.txt
+          git config user.name "Coleman1321"
+          git config user.email "devenc@me.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "Build Metal Fight Index site [skip ci]"
+            git push
+          fi
