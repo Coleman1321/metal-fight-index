@@ -1,0 +1,366 @@
+[
+ {
+  "group": "MFB-0097",
+  "name": "Dark Wolf DF145FS",
+  "description": "A Balance-type Hybrid Wheel System Bey released by Takara Tomy in the BB-32 Hybrid Wheel Battle Set on March 28, 2009, alongside Storm Pegasis 105RF. It pairs the Wolf Face Bolt and Energy Ring with the twelve-spiked Dark Fusion Wheel, a DF145 Spin Track and a Flat Sharp tip. In Beyblade: Metal Fusion it is the Bey of Doji, leader of the Dark Nebula, who uses it against Kyoya's Rock Leone.",
+  "sources": ["https://beyblade.fandom.com/wiki/Dark_Wolf_DF145FS", "https://beyblade.fandom.com/wiki/Fusion_Wheel_-_Storm"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0098",
+  "name": "Storm Pegasis 105RF",
+  "description": "An Attack-type Hybrid Wheel System Bey and the signature Bey of Gingka Hagane in Beyblade: Metal Fusion, built from the Pegasus Face Bolt and Energy Ring, the three-winged Storm Fusion Wheel, a 105 Spin Track and a Rubber Flat tip. It debuted as the BB-28 Starter on March 28, 2009; this entry is the copy included in the BB-32 Hybrid Wheel Battle Set released the same day. The hard rubber tip gives it a fast, aggressive movement pattern, though a fresh tip is prone to knocking the Bey out of the stadium.",
+  "sources": ["https://www.beywiki.com/index.php?title=Storm_Pegasis_105RF&oldid=6688&printable=yes", "https://beyblade.fandom.com/wiki/Fusion_Wheel_-_Storm"],
+  "status": "verified",
+  "flags": ["Catalog code BB-32 is the Hybrid Wheel Battle Set; the standalone Starter release of this Bey is BB-28."]
+ },
+ {
+  "group": "MFB-0099",
+  "name": "Flame Sagittario C145S",
+  "description": "A Stamina-type Hybrid Wheel System Bey released by Takara Tomy as the BB-35 Booster on April 25, 2009. It combines the Sagittario Face Bolt and Energy Ring with the near-circular Flame Fusion Wheel, the Claw 145 Spin Track, whose three outward wings shield it from low attackers, and a Sharp tip. The Flame Wheel debuted with this release and became a valued Stamina part, while C145 became a key Defense track.",
+  "sources": ["https://www.beywiki.com/index.php?title=Flame_Sagittario_C145S&direction=prev&oldid=11608&printable=yes"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0100",
+  "name": "Flame Sagittario C145S",
+  "description": "Hasbro's western release of Flame Sagittario C145S, listed as BB-35 in Hasbro's Metal Fusion line, which reached Canada in May 2010 and the United States in August 2010. It is the same Stamina-type combination as the Japanese BB-35: Sagittario Face Bolt and Energy Ring, Flame Fusion Wheel, Claw 145 Spin Track and Sharp tip. Hasbro also issued a red-painted-parts version in the Faceoff: Sagittario Flame Claw 2-pack.",
+  "sources": ["https://www.beywiki.com/index.php?title=Flame_Sagittario_C145S&direction=prev&oldid=11608&printable=yes", "https://beyblade.fandom.com/wiki/List_of_Metal_Series_products_(Hasbro)"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0101",
+  "name": "Flame Sagittario C145S",
+  "description": "Hasbro's Flame Sagittario C145S as sold in a 2-pack (catalog code BB-35A). The Bey itself is the Stamina-type BB-35 combination of Sagittario Face Bolt and Energy Ring, Flame Fusion Wheel, Claw 145 Spin Track and Sharp tip, and Hasbro released a red-painted-parts version in the Faceoff: Sagittario Flame Claw 2-pack. Which of Hasbro's two 2-pack codes (BB-35A or BB-35C) corresponds to that Faceoff pack was not confirmed in the sources checked.",
+  "sources": ["https://www.beywiki.com/index.php?title=Flame_Sagittario_C145S&direction=prev&oldid=11608&printable=yes"],
+  "status": "partial",
+  "flags": ["Catalog lists two Flame Sagittario 2-pack codes (BB-35A and BB-35C) but sources confirm only one named 2-pack, Faceoff: Sagittario Flame Claw; the second pack's identity is unconfirmed."]
+ },
+ {
+  "group": "MFB-0102",
+  "name": "Flame Sagittario C145S",
+  "description": "Hasbro's Flame Sagittario C145S as sold in a 2-pack (catalog code BB-35C). The Bey itself is the Stamina-type BB-35 combination of Sagittario Face Bolt and Energy Ring, Flame Fusion Wheel, Claw 145 Spin Track and Sharp tip, and Hasbro released a red-painted-parts version in the Faceoff: Sagittario Flame Claw 2-pack. Which of Hasbro's two 2-pack codes (BB-35A or BB-35C) corresponds to that Faceoff pack was not confirmed in the sources checked.",
+  "sources": ["https://www.beywiki.com/index.php?title=Flame_Sagittario_C145S&direction=prev&oldid=11608&printable=yes"],
+  "status": "partial",
+  "flags": ["Catalog lists two Flame Sagittario 2-pack codes (BB-35A and BB-35C) but sources confirm only one named 2-pack, Faceoff: Sagittario Flame Claw; the second pack's identity is unconfirmed."]
+ },
+ {
+  "group": "MFB-0104",
+  "name": "Clay Sagittario 145B",
+  "description": "A Defense-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-37 Random Booster Light Vol. 2, released May 23, 2009. It pairs the Sagittario Face Bolt and Energy Ring with a plastic Clay Light Wheel in place of a metal Fusion Wheel, on a 145 Spin Track with a Ball tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-clay", "https://beybladewiki.com/toys/beyblade/wind-aquario-100hf-s"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0105",
+  "name": "Clay Wolf 105B",
+  "description": "A Defense-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-37 Random Booster Light Vol. 2, released May 23, 2009. It pairs the Wolf Face Bolt and a neon-green Wolf Energy Ring with a plastic Clay Light Wheel in place of a metal Fusion Wheel, on a 105 Spin Track with a Ball tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beyblade.fandom.com/wiki/Clay_Wolf_105B", "https://beybladewiki.com/toys/part/light-wheel-clay"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0106",
+  "name": "Heat Leone D125FS",
+  "description": "A Balance-type Hybrid Wheel System Bey available only in Takara Tomy's BB-37 Random Booster Light Vol. 2, released May 23, 2009. It pairs the Leone Face Bolt and Energy Ring with a plastic Heat Light Wheel, the lightweight plastic counterpart of the Thunder Fusion Wheel, on a D125 Spin Track with a Flat Sharp tip. Like other Light Wheel Beys, it is made entirely of plastic at the wheel layer and is mainly a collector's item.",
+  "sources": ["https://beyblade.fandom.com/wiki/Heat_Leone_D125FS", "https://beybladewiki.com/toys/part/light-wheel-heat"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0107",
+  "name": "Heat Pegasis DF145WB",
+  "description": "A Balance-type Hybrid Wheel System Bey available only in Takara Tomy's BB-37 Random Booster Light Vol. 2, released May 23, 2009. It pairs the Pegasis Face Bolt and Pegasus I Energy Ring with a plastic Heat Light Wheel, the lightweight plastic counterpart of the Thunder Fusion Wheel, on a DF145 Spin Track with a Wide Ball tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-heat", "https://beybladewiki.com/toys/beyblade/wind-aquario-100hf-s"],
+  "status": "verified",
+  "flags": []
+ }
+,
+ {
+  "group": "MFB-0108",
+  "name": "Mad Leone 145FS",
+  "description": "A Balance-type Hybrid Wheel System Bey exclusive to Takara Tomy's BB-37 Random Booster Light Vol. 2, released May 23, 2009. It pairs the Leone Face Bolt and Energy Ring with a plastic Mad Light Wheel, the lightweight plastic version of the Dark Fusion Wheel, on a tall 145 Spin Track with a Flat Sharp tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/mad-leone-145fs", "https://beybladewiki.com/toys/part/light-wheel-mad"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0109",
+  "name": "Mad Sagittario DF145HF",
+  "description": "An Attack-type Hybrid Wheel System Bey exclusive to Takara Tomy's BB-37 Random Booster Light Vol. 2, released May 23, 2009. It pairs the Sagittario Face Bolt and Energy Ring with a plastic Mad Light Wheel, the lightweight plastic version of the Dark Fusion Wheel, on a winged DF145 Spin Track with a Hole Flat tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/mad-sagittario-df145hf", "https://beybladewiki.com/toys/part/light-wheel-mad"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0110",
+  "name": "Wind Aquario 100HF/S",
+  "description": "An Attack-type Hybrid Wheel System Bey released by Takara Tomy on May 23, 2009 as the prize Bey of BB-37 Random Booster Light Vol. 2. It pairs the Aquario Face Bolt and Energy Ring with a plastic Wind Light Wheel, the lightweight plastic version of the Storm Fusion Wheel, on a 100 Spin Track with a Hole Flat/Sharp tip that switches between attack and stamina modes. In Beyblade: Metal Fusion it is the Bey of Hikaru Hasama, and Hasbro later released a metal-wheel version as Storm Aquario 100HF/S.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/wind-aquario-100hf-s", "https://beyblade.fandom.com/wiki/Wind_Aquario_100HF/S"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0111",
+  "name": "Wind Wolf WD145WD",
+  "description": "A Defense-type Hybrid Wheel System Bey available only in Takara Tomy's BB-37 Random Booster Light Vol. 2, released May 23, 2009. Sources list it as Wind Wolf WD145WB, pairing the Wolf Face Bolt and Energy Ring with a plastic Wind Light Wheel, the lightweight plastic version of the Storm Fusion Wheel, on a WD145 Spin Track with a Wide Ball tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-wind", "https://beybladewiki.com/toys/beyblade/wind-aquario-100hf-s"],
+  "status": "partial",
+  "flags": ["Catalog lists this Bey as Wind Wolf WD145WD (Wide Defense tip), but all sources checked list it as Wind Wolf WD145WB (Wide Ball tip) in Random Booster Light Vol. 2."]
+ },
+ {
+  "group": "MFB-0112",
+  "name": "Storm Aquario 100HF/S",
+  "description": "An Attack-type Hybrid Wheel System Bey released by Hasbro as a Starter Pack in western countries in May 2010, listed as BB-37. It is Hasbro's version of the Takara Tomy prize Bey Wind Aquario 100HF/S, swapping the plastic Wind Light Wheel for the metal Storm Fusion Wheel while keeping the Aquario Face Bolt and Energy Ring, 100 Spin Track and mode-changing Hole Flat/Sharp tip. It is Hikaru Hasama's Bey in the English version of Beyblade: Metal Fusion.",
+  "sources": ["https://beyblade.fandom.com/wiki/Storm_Aquario_100HF/S", "https://beyblade.fandom.com/wiki/List_of_Metal_Series_products_(Hasbro)"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0113",
+  "name": "Dark Bull H145SD",
+  "description": "A Balance-type Hybrid Wheel System Bey released by Takara Tomy as the BB-40 Booster on June 20, 2009. It pairs the Bull Face Bolt and Energy Ring with the twelve-spiked Dark Fusion Wheel, a Horn 145 Spin Track and a Semi-Defense tip, a tip that quickly became a top Stamina part. In Beyblade: Metal Fusion it is the Bey of Benkei Hanawa, given to him by Doji.",
+  "sources": ["http://wiki.worldbeyblade.org/index.php?title=Dark_Bull_H145SD&oldid=6057"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0114",
+  "name": "Dark Bull H145SD",
+  "description": "Hasbro's western release of Dark Bull H145SD, listed as BB-40 in Hasbro's Metal Fusion line, which reached Canada in May 2010 and the United States in August 2010. It is the same Balance-type combination as the Japanese BB-40: Bull Face Bolt and Energy Ring, Dark Fusion Wheel, Horn 145 Spin Track and Semi-Defense tip. Hasbro also issued an orange-and-black painted-parts version in the Faceoff: Red Horn Uppercut 2-pack.",
+  "sources": ["http://wiki.worldbeyblade.org/index.php?title=Dark_Bull_H145SD&oldid=6057", "https://beyblade.fandom.com/wiki/List_of_Metal_Series_products_(Hasbro)"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0115",
+  "name": "Dark Bull H145SD",
+  "description": "Hasbro's Dark Bull H145SD as sold in a 2-pack (catalog code BB-40A). The Bey itself is the Balance-type BB-40 combination of Bull Face Bolt and Energy Ring, Dark Fusion Wheel, Horn 145 Spin Track and Semi-Defense tip, and Hasbro released an orange-with-black-stripes painted-parts version in the Faceoff: Red Horn Uppercut 2-pack. The BB-40A code mapping to that Faceoff pack was not directly confirmed in the sources checked.",
+  "sources": ["http://wiki.worldbeyblade.org/index.php?title=Dark_Bull_H145SD&oldid=6057"],
+  "status": "partial",
+  "flags": []
+ },
+ {
+  "group": "MFB-0117",
+  "name": "Lightning L-Drago 100HF",
+  "description": "An Attack-type Hybrid Wheel System Bey released by Takara Tomy as the BB-43 Starter on July 18, 2009. It is a left-spin Bey built from the L-Drago Face Bolt and Energy Ring, the Lightning Fusion Wheel, a 100 Spin Track and a Hole Flat tip. Rotating the L-Drago Energy Ring 180 degrees switches the wheel between Upper Mode, for heavy Smash Attack, and Multi-Hit Mode, and it was one of the first left-spin Beys in the Hybrid Wheel System.",
+  "sources": ["https://www.beywiki.com/index.php?title=Lightning_L_Drago_100HF&oldid=5147&printable=yes", "https://beybladewiki.com/toys/part/fusion-wheel-lightning"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0118",
+  "name": "Lightning L-Drago 100HF",
+  "description": "Hasbro's western release of Lightning L-Drago 100HF, listed as BB-43 in Hasbro's Metal Fusion line, which reached Canada in May 2010 and the United States in August 2010. It is the same left-spin Attack-type combination as the Japanese BB-43: L-Drago Face Bolt and Energy Ring, Lightning Fusion Wheel with its two switchable modes, 100 Spin Track and Hole Flat tip. Hasbro also issued recolored versions in the Super Vortex Battle Set and the Faceoff: Dragon Bite Strike 2-pack.",
+  "sources": ["https://www.beywiki.com/index.php?title=Lightning_L_Drago_100HF&oldid=5147&printable=yes", "https://beyblade.fandom.com/wiki/List_of_Metal_Series_products_(Hasbro)"],
+  "status": "verified",
+  "flags": []
+ }
+,
+ {
+  "group": "MFB-0119",
+  "name": "Lightning L-Drago 100HF",
+  "description": "Hasbro's Lightning L-Drago 100HF as sold in a set or bundle (catalog code BB-43B). The Bey itself is the left-spin Attack-type BB-43 combination of L-Drago Face Bolt and Energy Ring, Lightning Fusion Wheel, 100 Spin Track and Hole Flat tip, and Hasbro released a recolored version, with a gold chrome Clear Wheel, red chrome metal wheel and blue track and bottom, in the Super Vortex Battle Set. The BB-43B code mapping to that set was not directly confirmed in the sources checked.",
+  "sources": ["https://www.beywiki.com/index.php?title=Lightning_L_Drago_100HF&oldid=5147&printable=yes"],
+  "status": "partial",
+  "flags": []
+ },
+ {
+  "group": "MFB-0120",
+  "name": "Lightning L-Drago 100HF",
+  "description": "Hasbro's Lightning L-Drago 100HF as sold in a 2-pack (catalog code BB-43C). The Bey itself is the left-spin Attack-type BB-43 combination of L-Drago Face Bolt and Energy Ring, Lightning Fusion Wheel, 100 Spin Track and Hole Flat tip, and Hasbro released it in the Faceoff: Dragon Bite Strike 2-pack. The BB-43C code mapping to that Faceoff pack was not directly confirmed in the sources checked.",
+  "sources": ["https://www.beywiki.com/index.php?title=Lightning_L_Drago_100HF&oldid=5147&printable=yes"],
+  "status": "partial",
+  "flags": []
+ },
+ {
+  "group": "MFB-0122",
+  "name": "Dark Leone C145B",
+  "description": "A Balance-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. It pairs the Leone Face Bolt and Energy Ring with the twelve-spiked Dark Fusion Wheel, a Claw 145 Spin Track and a Ball tip, in a dark purple color scheme. It has no anime owner and was sold only through that random booster.",
+  "sources": ["https://www.beydex.me/catalog/BB-44-5-dark-leone-c145b", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0123",
+  "name": "Dark Sagittario WD145SD",
+  "description": "A Defense-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. It pairs the Sagittario Face Bolt and Energy Ring with the twelve-spiked Dark Fusion Wheel, a Wide Defense 145 Spin Track and a Semi-Defense tip, in a turquoise color scheme. It has no anime owner and was sold only through that random booster.",
+  "sources": ["https://beybladewiki.com/toys/part/energy-ring-sagittario", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0124",
+  "name": "Flame Bull 105WB",
+  "description": "A Defense-type Hybrid Wheel System Bey available only in Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. It pairs the Bull Face Bolt and a translucent blue Bull Energy Ring, one of the heaviest Clear Wheels, with the near-circular Flame Fusion Wheel, a low 105 Spin Track and a Wide Ball tip. It has no anime owner and was sold only through that random booster.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/flame-bull-105wb", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0125",
+  "name": "Flame Wolf H145S",
+  "description": "A Stamina-type Hybrid Wheel System Bey available only in Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. It pairs the Wolf Face Bolt and Energy Ring with the near-circular Flame Fusion Wheel, a Horn 145 Spin Track and a Sharp tip, in a purple color scheme. It has no anime owner and was sold only through that random booster.",
+  "sources": ["https://beybladewiki.com/toys/part/fusion-wheel-flame", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0126",
+  "name": "Rock Bull WD145HF",
+  "description": "A Balance-type Hybrid Wheel System Bey available only in Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. It pairs the Bull Face Bolt and a white Bull Energy Ring with the six-protrusion Rock Fusion Wheel, a Wide Defense 145 Spin Track and a Hole Flat tip, in a navy color scheme. It has no anime owner and was sold only through that random booster.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/rock-bull-wd145hf", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0127",
+  "name": "Rock Wolf H145B",
+  "description": "A Defense-type Hybrid Wheel System Bey exclusive to Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. It pairs the Wolf Face Bolt and a translucent yellow Wolf Energy Ring with the six-protrusion Rock Fusion Wheel, a Horn 145 Spin Track and a Ball tip. The Rock wheel's shape produces heavy recoil, so the Bey is considered a collector's item rather than a competitive choice.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/rock-wolf-h145b", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0128",
+  "name": "Storm Pegasus 100RF",
+  "description": "An Attack-type Hybrid Wheel System Bey released as the special Stardust version of Storm Pegasis in Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. Sources list it as Storm Pegasis 100RF Stardust Ver., with a dark translucent blue Clear Wheel and metallic blue metal wheel plus new stickers, pairing the Pegasus Face Bolt and Energy Ring with the three-winged Storm Fusion Wheel, a 100 Spin Track and a Rubber Flat tip. The lower 100 track and rubber tip make it a stronger Attack combination than the 105RF starter version.",
+  "sources": ["https://www.beywiki.com/index.php?title=Storm_Pegasis_105RF&oldid=6688&printable=yes", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis", "https://beyblade.fandom.com/wiki/Fusion_Wheel_-_Storm"],
+  "status": "partial",
+  "flags": ["Catalog names this entry Storm Pegasus 100RF, but Takara sources list it as Storm Pegasis 100RF Stardust Ver.; 'Pegasus' is the Hasbro spelling and the Stardust qualifier is omitted in the catalog."]
+ },
+ {
+  "group": "MFB-0129",
+  "name": "Storm Sagittario WD145SD",
+  "description": "A Balance-type Hybrid Wheel System Bey available only in Takara Tomy's BB-44 Random Booster Vol. 3 Stardust Pegasis, released July 18, 2009. Sources list it as Storm Sagittario 145SD, pairing the Sagittario Face Bolt and Energy Ring with the three-winged Storm Fusion Wheel, a 145 Spin Track and a Semi-Defense tip, in a light orange color scheme. It has no anime owner and was sold only through that random booster.",
+  "sources": ["https://beybladewiki.com/toys/part/energy-ring-sagittario", "http://wiki.worldbeyblade.org/index.php?title=Random_Booster_Vol._3_Stardust_Pegasis"],
+  "status": "partial",
+  "flags": ["Catalog lists this Bey as Storm Sagittario WD145SD, but all sources checked list it as Storm Sagittario 145SD, with the plain 145 Spin Track rather than WD145."]
+ }
+,
+ {
+  "group": "MFB-0130",
+  "name": "Clay Aries ED145B",
+  "description": "A Defense-type Hybrid Wheel System Bey released by Takara Tomy on August 8, 2009 as the prize Bey of BB-45 Random Booster Light Vol. 3. It pairs the Aries Face Bolt and Energy Ring with a plastic Clay Light Wheel in place of a metal Fusion Wheel, an Eternal Defense 145 Spin Track whose three wings rotate freely, and a Ball tip. In Beyblade: Metal Fusion it is the Bey of Hyoma, who swaps its Ball tip for a Semi-Flat one during the Survival Battle Tournament.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/clay-aries-ed145b", "https://beyblade.fandom.com/wiki/Clay_Aries_ED145B"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0131",
+  "name": "Clay Pegasus 145S",
+  "description": "A Stamina-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-45 Random Booster Light Vol. 3, released August 8, 2009. It pairs the Pegasus Face Bolt and Energy Ring with a plastic Clay Light Wheel in place of a metal Fusion Wheel, on a 145 Spin Track with a Sharp tip, in a yellow color scheme. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-clay", "https://www.premiumtoy.my/original-takara-tomy-beyblade-metal-fight-bb45-random-booster-poor-box-condition.html"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0132",
+  "name": "Heat Leone H145S",
+  "description": "A Stamina-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-45 Random Booster Light Vol. 3, released August 8, 2009. It pairs the Leone Face Bolt and Energy Ring with a plastic Heat Light Wheel, the lightweight plastic counterpart of the Thunder Fusion Wheel, on a Horn 145 Spin Track with a Sharp tip, in a transparent black color scheme. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-heat", "https://beyblade.fandom.com/wiki/Heat_Leone_H145S"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0133",
+  "name": "Mad Bull C145HF",
+  "description": "An Attack-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-45 Random Booster Light Vol. 3, released August 8, 2009. It pairs the Bull Face Bolt and Energy Ring with a plastic Mad Light Wheel, the lightweight plastic version of the Dark Fusion Wheel, on a Claw 145 Spin Track with a Hole Flat tip, in a turquoise color scheme. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-mad", "https://beybladewiki.com/toys/part/spin-track-claw-145"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0134",
+  "name": "Mad Sagittario C145SD",
+  "description": "A Balance-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-45 Random Booster Light Vol. 3, released August 8, 2009. It pairs the Sagittario Face Bolt and Energy Ring with a plastic Mad Light Wheel, the lightweight plastic version of the Dark Fusion Wheel, on a Claw 145 Spin Track with a Semi-Defense tip, in a bright red color scheme. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-mad", "https://beybladewiki.com/toys/part/energy-ring-sagittario"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0135",
+  "name": "Wind Sagittario 100SD",
+  "description": "A Balance-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-45 Random Booster Light Vol. 3, released August 8, 2009. It pairs the Sagittario Face Bolt and Energy Ring with a plastic Wind Light Wheel, the lightweight plastic version of the Storm Fusion Wheel, on a 100 Spin Track with a Semi-Defense tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/part/light-wheel-wind", "https://beybladewiki.com/toys/part/energy-ring-sagittario"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0136",
+  "name": "Wind Wolf H145D",
+  "description": "A Balance-type Hybrid Wheel System Bey available only as one of the eight possible pulls in Takara Tomy's BB-45 Random Booster Light Vol. 3, released August 8, 2009. It pairs the Wolf Face Bolt and a hot pink Wolf Energy Ring with a plastic Wind Light Wheel, the lightweight plastic version of the Storm Fusion Wheel, on a Horn 145 Spin Track with a Defense tip. Like other Light Wheel Beys, the plastic wheel makes it fragile in battle and mainly a collector's item.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/wind-wolf-h145d", "https://beybladewiki.com/toys/part/light-wheel-wind"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0137",
+  "name": "Rock Aries ED145B",
+  "description": "A Defense-type Hybrid Wheel System Bey released by Hasbro as BB-45 in its Metal Fusion line, which reached Canada in May 2010 and the United States in August 2010. It is Hasbro's version of Takara Tomy's prize Bey Clay Aries ED145B, swapping the plastic Clay Light Wheel for the metal Rock Fusion Wheel while keeping the Aries Face Bolt and Energy Ring, Eternal Defense 145 Spin Track and Ball tip, in a magenta color scheme. It is Hyoma's Bey in the English version of Beyblade: Metal Fusion, where it is called Rock Aries.",
+  "sources": ["https://beybladewiki.com/toys/beyblade/clay-aries-ed145b", "https://beyblade.fandom.com/wiki/List_of_Metal_Series_products_(Hasbro)"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0138",
+  "name": "Earth Aquila 145WD",
+  "description": "A Balance-type Hybrid Wheel System Bey released by Takara Tomy as the BB-47 Starter on September 19, 2009. It pairs the Aquila Face Bolt and Energy Ring with the near-circular, low-recoil Earth Fusion Wheel, a 145 Spin Track and a Wide Defense tip, a combination prized for Defense and Stamina play. In Beyblade: Metal Fusion it is the Bey of Tsubasa Otori, and Hasbro renamed it Earth Eagle for western releases.",
+  "sources": ["https://www.beywiki.com/index.php?title=Earth_Aquila_145WD&direction=prev&oldid=10975&printable=yes", "https://beybladebc.fandom.com/wiki/Earth_Eagle_145WD"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0139",
+  "name": "Earth Eagle 145WD",
+  "description": "Hasbro's western release of Earth Aquila 145WD, renamed Earth Eagle and listed as BB-47 in Hasbro's Metal Fusion line, which reached Canada in May 2010 and the United States in August 2010. It is the same Balance-type combination as the Japanese BB-47: Eagle Face Bolt and Energy Ring, Earth Fusion Wheel, 145 Spin Track and Wide Defense tip. In Beyblade: Metal Fusion it is the Bey of Tsubasa Otori, who first uses it in episode 24.",
+  "sources": ["https://beybladebc.fandom.com/wiki/Earth_Eagle_145WD", "https://beyblade.fandom.com/wiki/List_of_Metal_Series_products_(Hasbro)"],
+  "status": "verified",
+  "flags": []
+ }
+,
+ {
+  "group": "MFB-0140",
+  "name": "Earth Eagle 145WD",
+  "description": "Hasbro's Earth Eagle 145WD as sold in a 2-pack (catalog code BB-47A). The Bey itself is the Balance-type BB-47 combination of Eagle Face Bolt and Energy Ring, Earth Fusion Wheel, 145 Spin Track and Wide Defense tip, and Hasbro released a grey painted-parts version in the Faceoff: Metal Wing Smash 2-pack. The BB-47A code mapping to that Faceoff pack was not directly confirmed in the sources checked.",
+  "sources": ["https://beybladebc.fandom.com/wiki/Earth_Eagle_145WD"],
+  "status": "partial",
+  "flags": []
+ },
+ {
+  "group": "MFB-0141",
+  "name": "Earth Eagle 145WD",
+  "description": "Hasbro's Earth Eagle 145WD as sold in a set or bundle (catalog code BB-47B). The Bey itself is the Balance-type BB-47 combination of Eagle Face Bolt and Energy Ring, Earth Fusion Wheel, 145 Spin Track and Wide Defense tip, and Hasbro released a dark purple version in the Gan Gan Galaxy gift set. The BB-47B code mapping to that gift set was not directly confirmed in the sources checked.",
+  "sources": ["https://beybladebc.fandom.com/wiki/Earth_Eagle_145WD"],
+  "status": "partial",
+  "flags": []
+ },
+ {
+  "group": "MFB-0143",
+  "name": "Flame Libra T125ES",
+  "description": "A Stamina-type Hybrid Wheel System Bey released by Takara Tomy as the BB-48 Booster on September 19, 2009. It pairs the Libra Face Bolt and a translucent green Libra Energy Ring with the near-circular Flame Fusion Wheel, a Tornado 125 Spin Track and an Eternal Sharp tip, whose free-spinning point sits on a metal shaft. The original Libra Energy Ring mold fit its metal wheel loosely and rattled, a flaw fixed in a later reshuffle-set release.",
+  "sources": ["https://www.beywiki.com/index.php?title=Flame_Libra_T125ES&direction=next&oldid=11530"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0144",
+  "name": "Flame Libra T125ES",
+  "description": "Hasbro's western release of Flame Libra T125ES, listed as BB-48 in Hasbro's Metal Fusion line, which reached Canada in May 2010 and the United States in August 2010. It is the same Stamina-type combination as the Japanese BB-48: Libra Face Bolt and Energy Ring, Flame Fusion Wheel, Tornado 125 Spin Track and Eternal Sharp tip. Hasbro also issued a recolored version, with a gunmetal grey Flame wheel and teal Libra ring, in the Ultimate Gift Set.",
+  "sources": ["https://www.beywiki.com/index.php?title=Flame_Libra_T125ES&direction=next&oldid=11530", "https://beyblade.fandom.com/wiki/List_of_Metal_Series_products_(Hasbro)"],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0145",
+  "name": "Flame Libra T125ES",
+  "description": "Hasbro's Flame Libra T125ES as sold in a set or bundle (catalog code BB-48A). The Bey itself is the Stamina-type BB-48 combination of Libra Face Bolt and Energy Ring, Flame Fusion Wheel, Tornado 125 Spin Track and Eternal Sharp tip, and Hasbro released a recolored version, with a gunmetal grey Flame wheel and teal Libra ring, in the Ultimate Gift Set. The BB-48A code mapping to that gift set was not directly confirmed in the sources checked.",
+  "sources": ["https://www.beywiki.com/index.php?title=Flame_Libra_T125ES&direction=next&oldid=11530"],
+  "status": "partial",
+  "flags": []
+ }
+]

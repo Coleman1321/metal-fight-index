@@ -1,0 +1,515 @@
+[
+ {
+  "group": "MFB-0001",
+  "name": "Prototype Pegasus 105F",
+  "description": "The BB-00 Pegasis Prototype is a silver, paintless (bare die-cast) version of Pegasis 105F, released as an event exclusive rather than a retail product. It could be obtained at the World Hobby Fair 2008 or by winning three consecutive matches on the GanGan Stadium arcade machine (Bey Tai 1). It uses the same 105 track and Flat tip as the standard release, with the unpainted metal wheel as its distinguishing feature.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Metal_Fight_Beyblade&direction=prev&oldid=1609&printable=yes",
+   "https://beyblade.fandom.com/wiki/Wheel_-_Pegasis"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0002",
+  "name": "Pegasus 105F",
+  "description": "Pegasis 105F was one of the first four Metal Fight Beyblades released, launching in Japan on August 9, 2008 as Starter BB-01 alongside Bull, Leone and Sagittario in the Horoscope Series. It is an Attack type built from the three-winged Pegasis wheel, a 105 spin track and a Flat performance tip. Its wheel was redesigned from an earlier, more aggressive prototype shape before launch, and the three-winged design later became known as one of the best Smash Attack wheels of the Metal System.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Pegasis_105F&direction=prev&oldid=10823",
+   "https://beyblade.fandom.com/wiki/Wheel_-_Pegasis"
+  ],
+  "status": "verified",
+  "flags": [
+   "Catalog spells the name 'Pegasus'; Takara Tomy and Beyblade Wiki spell it 'Pegasis'."
+  ]
+ },
+ {
+  "group": "MFB-0003",
+  "name": "Bull 125SF",
+  "description": "Bull 125SF was one of the first four Metal Fight Beyblades, released in Japan on August 9, 2008 as Starter BB-02. It is a Balance type pairing the two-winged Bull wheel, whose sloped wings and nose-ring half-circles evoke a bull, with a 125 track and a Semi-Flat tip, and it is Benkei Hanawa's Beyblade in the manga. The wheel was briefly considered one of the most offensive early Metal System wheels before being outclassed by later releases.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Bull_125SF&direction=next&oldid=5357&printable=yes",
+   "https://beybladewiki.com/toys/part/wheel-bull"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0004",
+  "name": "Sagittario 145S",
+  "description": "Sagittario 145S was one of the first four Metal Fight Beyblades, released in Japan on August 9, 2008 as Starter BB-03. It is a Stamina type with a round wheel shaped by two large crescents forming the archer's bows, a tall 145 track and a Sharp tip, and it is Kenta Yumiya's Beyblade in the manga. Despite its stamina design, its rim-weighted shape later found use in smash-attack combinations.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Sagittario_145S&direction=next&oldid=11586&printable=yes",
+   "https://beybladewiki.com/toys/part/wheel-sagittario"
+  ],
+  "status": "verified",
+  "flags": [
+   "beybladewiki.com's Sagittario 'About' text says 'BB-04 Starter Sagittario 145S', contradicting its own spec table (BB-03) and Beywiki; BB-04 is Leone 145D. Catalog's BB-03 is correct."
+  ]
+ },
+ {
+  "group": "MFB-0005",
+  "name": "Leone 145D",
+  "description": "Leone 145D was one of the first four Metal Fight Beyblades, released in Japan on August 9, 2008 as Starter BB-04. It is a Defense type built around a compact, heavy Leone wheel with six lion-paw protrusions, a 145 track and a Defense tip, and it is Kyoya Tategami's Beyblade in the manga. It was the first Defense-type wheel Takara Tomy produced for the Metal System.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Leone_145D&oldid=8069&printable=yes",
+   "https://beybladewiki.com/toys/part/wheel-leone"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0006",
+  "name": "Pegasus 145D",
+  "description": "Pegasis 145D is a Booster (BB-05) reconfiguration of the launch-day Pegasis wheel, released in Japan on August 9, 2008. It pairs the three-winged Pegasis wheel with a taller 145 track and a Defense tip, making it a Defense type, and this release uses a black-and-silver color scheme. It was sold as a booster pack without a launcher.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Metal_Fight_Beyblade&oldid=1661&printable=yes",
+   "https://beyblade.fandom.com/wiki/Wheel_-_Pegasis"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0007",
+  "name": "Bull 145S",
+  "description": "Bull 145S is a Booster (BB-06) reconfiguration of the Bull wheel, released in Japan on August 9, 2008. It combines the two-winged Bull wheel with a 145 track and a Sharp tip, making it a Stamina type. It was one of the four booster-pack versions of the launch Beyblades sold alongside the starters.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Metal_Fight_Beyblade&oldid=1661&printable=yes",
+   "https://www.beywiki.com/index.php?title=Bull_125SF&direction=next&oldid=5357&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0008",
+  "name": "Sagittario 125SF",
+  "description": "Sagittario 125SF is a Booster (BB-07) reconfiguration of the Sagittario wheel, released in Japan on August 9, 2008. It pairs the round, crescent-bowed Sagittario wheel with a 125 track and a Semi-Flat tip, making it a Balance type, and this release is green. It was sold as a booster pack without a launcher.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Metal_Fight_Beyblade&oldid=1661&printable=yes",
+   "https://www.beywiki.com/index.php?title=Sagittario_145S&direction=next&oldid=11586&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0009",
+  "name": "Leone 105F",
+  "description": "Leone 105F is a Booster (BB-08) reconfiguration of the Leone wheel, released in Japan on August 9, 2008. It combines the compact six-protrusion Leone wheel with a low 105 track and a Flat tip, making it an Attack type. It was sold as a booster pack without a launcher.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Metal_Fight_Beyblade&oldid=1661&printable=yes",
+   "https://www.beywiki.com/index.php?title=Leone_145D&oldid=8069&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0010",
+  "name": "Bull",
+  "description": "The BB-09 Pegasis DX Set, released in Japan on August 9, 2008, included a recolored Bull wheel with blue paint in place of the standard gold. The set was built around a clear version of Pegasis 105F, with the blue Bull wheel supplied as an extra part for customization.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Bull_125SF&diff=prev&oldid=5349&printable=yes",
+   "https://www.beywiki.com/index.php?title=Metal_Fight_Beyblade&oldid=1661&printable=yes"
+  ],
+  "status": "partial",
+  "flags": [
+   "Sources confirm a recolored blue Bull wheel was included in the BB-09 Pegasis DX Set, but do not confirm whether a Bull Face Bolt was also included, as the catalog parts list implies."
+  ]
+ }
+,
+ {
+  "group": "MFB-0011",
+  "name": "Pegasus 105F",
+  "description": "The BB-09 Pegasis DX Set, released in Japan on August 9, 2008, included a clear version of Pegasis 105F with blue and silver coloring. The set also came with a recolored blue Bull wheel as an extra part. It was one of the launch-day set releases alongside the four starters and four boosters.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Wheel_-_Pegasis",
+   "https://www.beywiki.com/index.php?title=Metal_Fight_Beyblade&oldid=1661&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0012",
+  "name": "Wolf D125B",
+  "description": "Wolf D125B is a Balance type released in Japan on September 18, 2008 as Starter BB-11. Its Lupus-themed wheel carries two sets of four closely packed spikes, paired with the new Defense 125 track, a 125 track with a passive weight ring, and a Ball tip, and it is Doji's Beyblade in the manga. The spikes face counter-clockwise, which undercuts its attack potential in right-spin play, so it is mainly a collector's piece.",
+  "sources": [
+   "https://beybladewiki.com/toys/beyblade/wolf-d125b",
+   "https://www.beywiki.com/index.php?title=Wolf_D125B&oldid=7934&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0013",
+  "name": "Wolf 105F",
+  "description": "Wolf 105F is a Booster (BB-12) reconfiguration of the Wolf wheel, released in Japan on September 18, 2008 alongside the Wolf D125B starter. It pairs the spiked Wolf wheel with a 105 track and a Flat tip, making it an Attack type, and this release is blue. It was sold as a booster pack without a launcher.",
+  "sources": [
+   "https://beybladewiki.com/toys/beyblade/wolf-d125b",
+   "https://www.beywiki.com/index.php?title=Wolf_D125B&oldid=7934&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0014",
+  "name": "Aries 125D",
+  "description": "Aries 125D is a Defense type released in Japan on September 18, 2008 as the prize Beyblade of Random Booster Vol. 1 Secret Aries (BB-13), with a 1-in-8 chance per booster. Its wheel is made of three ram heads, each with two horn protrusions, mounted on a 125 track with a Defense tip. The wheel is unusually light and exists in two molds, the second filling in the gaps between the heads and horns.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Aries_125D",
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0015",
+  "name": "Bull 105D",
+  "description": "Bull 105D is a Defense type released in Japan on September 18, 2008 in Random Booster Vol. 1 Secret Aries (BB-13). It pairs the two-winged Bull wheel with a 105 track and a Defense tip, and this pull is light blue. Each booster in the set contained one whole Beyblade at even 1-in-8 odds.",
+  "sources": [
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries",
+   "https://www.beywiki.com/index.php?title=Bull_125SF&diff=prev&oldid=5349&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0016",
+  "name": "Bull 105S",
+  "description": "Bull 105S is a Stamina type released in Japan on September 18, 2008 in Random Booster Vol. 1 Secret Aries (BB-13). It pairs the two-winged Bull wheel with a 105 track and a Sharp tip, and this pull is black. Each booster in the set contained one whole Beyblade at even 1-in-8 odds.",
+  "sources": [
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries",
+   "https://www.beywiki.com/index.php?title=Bull_125SF&diff=prev&oldid=5349&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0017",
+  "name": "Leone 125S",
+  "description": "Leone 125S is a Stamina type released in Japan on September 18, 2008 in Random Booster Vol. 1 Secret Aries (BB-13). It combines the compact Leone wheel with a 125 track and a Sharp tip. Each booster in the set contained one whole Beyblade at even 1-in-8 odds.",
+  "sources": [
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0018",
+  "name": "Pegasis 145F",
+  "description": "Pegasis 145F is an Attack type released in Japan on September 18, 2008 in Random Booster Vol. 1 Secret Aries (BB-13). It pairs the three-winged Pegasis wheel with a tall 145 track and a Flat tip. Each booster in the set contained one whole Beyblade at even 1-in-8 odds.",
+  "sources": [
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0019",
+  "name": "Pegasis 145SF",
+  "description": "Pegasis 145SF is a Balance type released in Japan on September 18, 2008 in Random Booster Vol. 1 Secret Aries (BB-13). It pairs the three-winged Pegasis wheel with a 145 track and a Semi-Flat tip. Each booster in the set contained one whole Beyblade at even 1-in-8 odds.",
+  "sources": [
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0020",
+  "name": "Sagittario 145F",
+  "description": "Sagittario 145F is an Attack type released in Japan on September 18, 2008 in Random Booster Vol. 1 Secret Aries (BB-13). It pairs the round, crescent-bowed Sagittario wheel with a 145 track and a Flat tip. Each booster in the set contained one whole Beyblade at even 1-in-8 odds.",
+  "sources": [
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0021",
+  "name": "Sagittario 145SF",
+  "description": "Sagittario 145SF is a Balance type released in Japan on September 18, 2008 in Random Booster Vol. 1 Secret Aries (BB-13). It pairs the round Sagittario wheel with a 145 track and a Semi-Flat tip, and this pull is red. Each booster in the set contained one whole Beyblade at even 1-in-8 odds.",
+  "sources": [
+   "https://beybladewiki.com/wiki/products/random-booster-vol-1-secret-aries",
+   "https://www.beywiki.com/index.php?title=Sagittario_145S&direction=next&oldid=11586&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ }
+,
+ {
+  "group": "MFB-0022",
+  "name": "Pegasus 105F",
+  "description": "The BB-20 BeyBattle Try Set, released in Japan on October 23, 2008, included a Pegasis 105F with a green wheel and clear face, track and bottom. The set paired it with a red Wolf D125B, two BeyPointers and two BeyLaunchers alongside a Balance-type BeyStadium. It was a try-out set aimed at new players rather than a standalone starter.",
+  "sources": [
+   "https://beybladewiki.com/toys/beyblade/wolf-d125b",
+   "https://www.beywiki.com/index.php?title=Pegasis_105F&direction=prev&oldid=10823"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0023",
+  "name": "Wolf D125B",
+  "description": "The BB-20 BeyBattle Try Set, released in Japan on October 23, 2008, included a red version of Wolf D125B alongside a green Pegasis 105F. The set also contained a Balance-type BeyStadium, two BeyPointers and two BeyLaunchers. It was a try-out set aimed at new players rather than a standalone starter.",
+  "sources": [
+   "https://beybladewiki.com/toys/beyblade/wolf-d125b",
+   "https://www.beywiki.com/index.php?title=Wolf_D125B&oldid=7934&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0024",
+  "name": "Aquario 105F",
+  "description": "Aquario 105F is an Attack type released in Japan on November 20, 2008 as part of the BB-21 Bey Custom Set Attack & Balance Type. Its round wheel has four wave-like fins around its circumference, paired with a 105 track and a Flat tip. In the Metal Fight Beyblade video game it is used by Blader 3, and in the Metal Masters anime it belongs to Mei-Mei.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Aquario_105F",
+   "https://beybladewiki.com/toys/beyblade/aquario-105f"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0025",
+  "name": "Pegasus 100HF",
+  "description": "The BB-21 Bey Custom Set Attack & Balance Type, released in Japan on November 20, 2008, included a black version of Pegasis 100HF, sold as Black Pegasis 100HF. It pairs the three-winged Pegasis wheel with a 100 track and a Hole Flat tip, and the set was designed so its Pegasis wheel could be combined with parts from the BB-22 set to build a 'Black Pegasis' set. It was sold only as part of the set, not as a standalone release.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Aquario_105F",
+   "https://beyblade.fandom.com/wiki/Bey_Custom_Set_Stamina_%26_Defense_Type"
+  ],
+  "status": "verified",
+  "flags": [
+   "Catalog name 'Pegasus 100HF' omits 'Black'; sources identify the BB-21 version specifically as Black Pegasis 100HF."
+  ]
+ },
+ {
+  "group": "MFB-0026",
+  "name": "Wolf 125SF",
+  "description": "Wolf 125SF is a Balance type released in Japan on November 20, 2008 as part of the BB-21 Bey Custom Set Attack & Balance Type. It pairs the spiked Wolf wheel with a 125 track and a Semi-Flat tip, and this version is blue. It was sold only as part of the set, not as a standalone release.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Wolf_D125B",
+   "https://beyblade.fandom.com/wiki/Wheel_-_Wolf"
+  ],
+  "status": "verified",
+  "flags": [
+   "beybladewiki.com's Wolf wheel table lists Wolf 125SF under BB-22, but the set contents and Fandom confirm BB-21; the catalog's BB-21 matches Fandom."
+  ]
+ },
+ {
+  "group": "MFB-0027",
+  "name": "Leone D125B",
+  "description": "Leone D125B is a Defense type released in Japan on November 20, 2008 as part of the BB-22 Bey Custom Set Stamina & Defense Type. It pairs the compact Leone wheel with a Defense 125 track and a Ball tip, and this version is black. It was sold only as part of the set, not as a standalone release.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Bey_Custom_Set_Stamina_%26_Defense_Type",
+   "https://beyblade.fandom.com/wiki/Spin_Track_-_Defense_125"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0028",
+  "name": "Libra 145S",
+  "description": "Libra 145S is a Stamina type released in Japan on November 20, 2008 as part of the BB-22 Bey Custom Set Stamina & Defense Type. It pairs the heavy, near-circular Libra wheel with a 145 track and a Sharp tip, and this version is purple. Libra was the heaviest and most dominant early Metal System wheel, later banned from WBO organized play.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Bey_Custom_Set_Stamina_%26_Defense_Type",
+   "https://beybladewiki.com/toys/beyblade/libra-df145bs"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0029",
+  "name": "Virgo DF145BS",
+  "description": "Virgo DF145BS is a Stamina type released in Japan on November 20, 2008 as part of the BB-22 Bey Custom Set Stamina & Defense Type. It pairs the smooth, circular Virgo wheel with a Down Force 145 track and a Ball Sharp tip, and this version is red. The set also included a black 105F and a Launcher Grip, which Takara Tomy advertised as combinable with BB-21's parts to build a 'Black Pegasis' set.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Bey_Custom_Set_Stamina_%26_Defense_Type",
+   "https://beyblade.fandom.com/wiki/Wheel_-_Virgo"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0030",
+  "name": "L-Drago 105F",
+  "description": "L-Drago 105F is an Attack type released in Japan on December 25, 2008 as Starter BB-23. Its wheel is the first left-spin wheel in the Metal System, built from three counter-clockwise dragon heads, paired with a 105 track and a Flat tip, and it is Ryuga's Beyblade in the manga. Its left-spin direction and steep slopes make it a destabilizer against right-spin opponents, and it later evolves into Lightning L-Drago 100HF.",
+  "sources": [
+   "https://beybladewiki.com/toys/beyblade/l-drago-105f",
+   "https://www.beywiki.com/index.php?title=L_Drago_105F&oldid=5715&printable=yes"
+  ],
+  "status": "verified",
+  "flags": [
+   "One old WBO product list gives December 27, 2008 for BB-23; Fandom and beybladewiki.com give December 25, 2008, matching the catalog."
+  ]
+ },
+ {
+  "group": "MFB-0031",
+  "name": "Escolpio WD145B",
+  "description": "Escolpio WD145B is a Defense type released in Japan on February 22, 2009 as Booster BB-24. Its wheel is formed from two large scorpion tails joined at each end into a near-circular shape, mounted on a Wide Defense 145 track with a Ball tip, and it is Busujima's Beyblade in the manga. At 31 grams it is among the lightest Metal System wheels, and its hollow, bell-like underside leaves it with little competitive use.",
+  "sources": [
+   "https://www.beywiki.com/index.php?title=Escolpio_WD145B&direction=next&oldid=12207",
+   "https://beybladewiki.com/toys/part/wheel-escolpio"
+  ],
+  "status": "verified",
+  "flags": []
+ }
+,
+ {
+  "group": "MFB-0032",
+  "name": "Aquario 105B",
+  "description": "Aquario 105B is a Defense type released in Japan on December 25, 2008 in Random Booster Vol. 2 Legend Pisces (BB-25). It pairs the four-finned, wave-shaped Aquario wheel with a 105 track and a Ball tip. It was available only through the random booster, at even 1-in-8 odds per booster.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces",
+   "https://beyblade.fandom.com/wiki/Aquario_105B"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0033",
+  "name": "Aquario DF145SF",
+  "description": "Aquario DF145SF is a Balance type released in Japan on December 25, 2008 in Random Booster Vol. 2 Legend Pisces (BB-25). It pairs the four-finned Aquario wheel with a Down Force 145 track and a Semi-Flat tip. It was available only through the random booster, at even 1-in-8 odds per booster.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0034",
+  "name": "Bull DF145HF",
+  "description": "Bull DF145HF is an Attack type released in Japan on December 25, 2008 in Random Booster Vol. 2 Legend Pisces (BB-25). It pairs the two-winged Bull wheel with a Down Force 145 track and a Hole Flat tip, and this pull is orange. It was available only through the random booster, at even 1-in-8 odds per booster.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces",
+   "https://www.beywiki.com/index.php?title=Bull_125SF&diff=prev&oldid=5349&printable=yes"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0035",
+  "name": "Libra 100F",
+  "description": "Libra 100F is an Attack type released in Japan on December 25, 2008 in Random Booster Vol. 2 Legend Pisces (BB-25). It pairs the heavy, near-circular Libra wheel with a 100 track and a Flat tip, using the third Libra mold, which reinforced the wheel's underside against breakage. It was available only through the random booster, at even 1-in-8 odds per booster.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces",
+   "https://beyblade.fandom.com/wiki/Libra_100F"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0036",
+  "name": "Libra D125HF",
+  "description": "Libra D125HF is an Attack type released in Japan on December 25, 2008 in Random Booster Vol. 2 Legend Pisces (BB-25). It pairs the heavy Libra wheel with a Defense 125 track and a Hole Flat tip. It was available only through the random booster, at even 1-in-8 odds per booster.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces",
+   "https://beyblade.fandom.com/wiki/Spin_Track_-_Defense_125"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0037",
+  "name": "Pisces D125BS",
+  "description": "Pisces D125BS is a Stamina type released in Japan on December 25, 2008 as the prize Beyblade of Random Booster Vol. 2 Legend Pisces (BB-25). Its wheel features two shark heads aligned clockwise, paired with a Defense 125 track and a Ball Sharp tip, and it is Ryutaro Fukami's Beyblade in the manga. A blue-detailed recolor later appeared in Hong Kong's 4 Layers Special Edition set, and it evolves into Thermal Pisces T125ES.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces",
+   "https://beybladewiki.com/toys/beyblade/pisces-d125bs"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0038",
+  "name": "Virgo 100B",
+  "description": "Virgo 100B is a Defense type released in Japan on December 25, 2008 in Random Booster Vol. 2 Legend Pisces (BB-25). It pairs the smooth, circular Virgo wheel with a 100 track and a Ball tip, and this pull is dark blue. It was available only through the random booster, at even 1-in-8 odds per booster.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces",
+   "https://beyblade.fandom.com/wiki/Wheel_-_Virgo"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0039",
+  "name": "Virgo 125BS",
+  "description": "Virgo 125BS is a Stamina type released in Japan on December 25, 2008 in Random Booster Vol. 2 Legend Pisces (BB-25). It pairs the smooth, circular Virgo wheel with a 125 track and a Ball Sharp tip, and this pull is purple. It was available only through the random booster, at even 1-in-8 odds per booster.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Random_Booster_Vol._2_Legend_Pisces",
+   "https://beyblade.fandom.com/wiki/Virgo_125BS"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0040",
+  "name": "Aquario 105F",
+  "description": "Aquario 105F was re-released as a Premium Returns Booster (BB-72) in Japan on April 1, 2010. This version is the black, Mei-Mei version from the Metal Masters anime, again pairing the four-finned Aquario wheel with a 105 track and a Flat tip. Premium Returns reissued Metal System Beyblades that had previously been hard to obtain through random boosters or sets.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Aquario_105F",
+   "https://beyblade.fandom.com/wiki/Premium_Returns"
+  ],
+  "status": "verified",
+  "flags": [
+   "Catalog name 'Aquario 105F' does not note that the BB-72 release is the black Mei-Mei version."
+  ]
+ }
+,
+ {
+  "group": "MFB-0042",
+  "name": "Pisces DF145BS",
+  "description": "Pisces DF145BS is a Stamina type released in Japan on July 24, 2010 as a Premium Returns Booster (BB-83). It pairs the twin-shark Pisces wheel with a Down Force 145 track and a Ball Sharp tip, using black detailing. It is the third Metal System Beyblade to appear in the anime, and in the Metal Fight Beyblade movie it is the Beyblade Helios owned as a child.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Pisces_DF145BS?file=Bb83a.jpg",
+   "https://beyblade.fandom.com/wiki/Premium_Returns",
+   "https://beyblade.fandom.com/wiki/Wheel_-_Pisces"
+  ],
+  "status": "verified",
+  "flags": [
+   "beybladewiki.com's Pisces D125BS page labels the BB-83 release as 'Pisces D125BS BB-83 Booster (black details)', but Fandom and the WBO product list identify BB-83 as Pisces DF145BS; the catalog matches the latter."
+  ]
+ },
+ {
+  "group": "MFB-0044",
+  "name": "Aries 145D",
+  "description": "Aries 145D is a Defense type released in Japan on September 18, 2010 as a Premium Returns Booster (BB-89). It pairs the three-ram-head Aries wheel with a 145 track and a Defense tip, and it is Hyoma's Beyblade. Takara Tomy re-released it because the Aries wheel was fragile and the original BB-13 prize version was scarce.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Aries_145D",
+   "https://beyblade.fandom.com/wiki/Premium_Returns"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0046",
+  "name": "Libra 100D",
+  "description": "Libra 100D is a Stamina type released in Japan on November 20, 2010 as part of the BB-96 Beyblade Super Deck, a Premium Returns set. It pairs the heavy Libra wheel, using its fourth and final mold, with a 100 track and a Defense tip. The set bundled three tournament-proven combinations, including this one, with a Metal Face Tool.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Beyblade_Super_Deck",
+   "https://beybladewiki.com/news/2010"
+  ],
+  "status": "verified",
+  "flags": []
+ },
+ {
+  "group": "MFB-0047",
+  "name": "Pegasus 85RF",
+  "description": "Pegasis 85RF is an Attack type released in Japan on November 20, 2010 as part of the BB-96 Beyblade Super Deck, sold as MF-H Pegasis 85RF with a Metal Face (Heavy). It pairs the three-winged Pegasis wheel with a low 85 track and a Rubber Flat tip, a combination that was a tournament staple at the time. The set bundled three tournament-proven combinations with a Metal Face Tool.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Beyblade_Super_Deck",
+   "https://beybladewiki.com/news/2010"
+  ],
+  "status": "verified",
+  "flags": [
+   "Catalog parts list omits the Metal Face (Heavy) that the BB-96 version is sold with as MF-H Pegasis 85RF."
+  ]
+ },
+ {
+  "group": "MFB-0048",
+  "name": "Aries 125D 4L Ver",
+  "description": "This Aries 125D is a recolor released in the Hong Kong-exclusive 4 Layers Special Edition set. It uses the second, lighter mold of the Aries wheel with a slightly lighter hue of paint, keeping the same 125 track and Defense tip as the original prize version. It was sold only as part of that set, alongside Virgo DF145BS and a yellow BeyLauncher.",
+  "sources": [
+   "https://beyblade.fandom.com/wiki/Aries_125D",
+   "https://beybladewiki.com/toys/beyblade/pisces-d125bs"
+  ],
+  "status": "verified",
+  "flags": []
+ }
+]
